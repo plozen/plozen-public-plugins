@@ -11,7 +11,7 @@
       "name": "plostack",
       "source": "./plugins/plostack",
       "description": "Plostack은 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 스킬팩입니다.",
-      "version": "0.6.7",
+      "version": "0.6.10",
       "category": "workflow",
       "author": {
         "name": "Plostack Contributors"

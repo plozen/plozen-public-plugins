@@ -2,7 +2,8 @@
 
 Plostack은 Codex와 Claude Code에서 쓸 수 있는 작업 오케스트레이션 플러그인입니다.
 
-- [작업 규칙](skills/public-orchestration-harness/SKILL.md)은 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내합니다. 필수 QA와 원격 조치의 승인 범위는 사용자·환경·저장소 지침을 따릅니다.
+- [프로젝트 QA](skills/project-qa/SKILL.md)는 변경 영향에 따른 자체 확인, 독립 Playwright 검증, 중요 변경의 회귀 테스트와 전체 검수를 안내합니다. Codex에서는 `plostack:project-qa`로 호출합니다.
+- [작업 규칙](skills/public-orchestration-harness/SKILL.md)은 프로젝트 작업공간, 승인된 전달과 운영 배포 후 정리를 안내합니다. 환경별 QA 도구와 원격 조치의 승인 범위는 사용자·환경·저장소 지침을 따릅니다.
 
 ## Codex 설치
 
