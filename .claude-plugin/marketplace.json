@@ -10,7 +10,7 @@
     {
       "name": "plostack",
       "source": "./plugins/plostack",
-      "description": "Plostack은 공개 디자인, 문서 제작, 전달 오케스트레이션 스킬팩입니다.",
+      "description": "Plostack은 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 스킬팩입니다.",
       "version": "0.6.7",
       "category": "workflow",
       "author": {

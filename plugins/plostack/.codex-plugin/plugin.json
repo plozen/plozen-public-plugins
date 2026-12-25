@@ -1,7 +1,7 @@
 {
   "name": "plostack",
   "version": "0.6.9+codex.20260927094132",
-  "description": "Plostack\uc740 Codex\uc6a9 exportable HTML \ubb38\uc11c, PDF/PPTX \ubcc0\ud658, \uc804\ub2ec \uc624\ucf00\uc2a4\ud2b8\ub808\uc774\uc158 \uc2a4\ud0ac\ud329\uc785\ub2c8\ub2e4.",
+  "description": "Plostack\uc740 Codex\uc5d0\uc11c \ud504\ub85c\uc81d\ud2b8 \uc791\uc5c5\uacf5\uac04, QA, \uc2b9\uc778\ub41c \uc804\ub2ec\uacfc \uc6b4\uc601 \ubc30\ud3ec \ud6c4 \uc815\ub9ac\ub97c \uc548\ub0b4\ud558\ub294 \ud50c\ub7ec\uadf8\uc778\uc785\ub2c8\ub2e4.",
   "author": {
     "name": "Plostack Contributors",
     "url": "https://github.com/plozen"
@@ -11,34 +11,19 @@
   "license": "MIT",
   "keywords": [
     "skills",
-    "html",
-    "exportable-html",
-    "pdf",
-    "html-to-pdf",
-    "pptx",
-    "html-to-pptx",
-    "portfolio",
-    "casebook",
-    "brainstorming",
     "orchestration",
-    "background-dispatch",
-    "subagents",
-    "worktrees",
     "commit",
     "git",
     "review",
     "qa",
     "workflow",
-    "finish-flow",
-    "local-preflight",
-    "pr-checks",
     "secrets"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Plostack",
-    "shortDescription": "Exportable HTML, HTML-to-PDF/PPTX, \uc804\ub2ec \ud750\ub984.",
-    "longDescription": "Plostack\uc740 PDF/PPTX export\ub97c \uc804\uc81c\ub85c \ud55c \ubb38\uc11c\ud615 HTML \uc124\uacc4, \uae30\uc874 HTML-to-PDF \ubcc0\ud658, \uae30\uc874 HTML-to-PPTX \ubcc0\ud658, \uc0c8 \ud504\ub808\uc820\ud14c\uc774\uc158 \uc0dd\uc131, \ube0c\ub808\uc778\uc2a4\ud1a0\ubc0d, \ubc31\uadf8\ub77c\uc6b4\ub4dc \ub514\uc2a4\ud328\uce58, \ub9ac\ubdf0/QA/\uac80\uc99d/\ube0c\ub79c\uce58/PR \uad00\ubb38, local-preflight/commit/push/PR checks \uc885\ub8cc \uc790\ub3d9\ud654\ub97c \ud3ec\ud568\ud55c \uacf5\uac1c \uc7ac\uc0ac\uc6a9 \uc2a4\ud0ac\uc744 \ubb36\uc740 \ud50c\ub7ec\uadf8\uc778\uc785\ub2c8\ub2e4. \uc791\uc5c5\uc740 \uacbd\ub7c9/\ud45c\uc900/\ubcf4\ud638\ub85c \ubd84\ub958\ud558\uba70, subagent \ud65c\uc6a9\uc740 \uba54\uc778 \uc5d0\uc774\uc804\ud2b8\uac00 \uc791\uc5c5 \uc131\uaca9\uc5d0 \ub530\ub77c \uc790\uc728 \ud310\ub2e8\ud569\ub2c8\ub2e4.",
+    "shortDescription": "\uc791\uc5c5\uacf5\uac04, QA, \uc2b9\uc778\ub41c \uc804\ub2ec\uacfc \ubc30\ud3ec \ud6c4 \uc815\ub9ac.",
+    "longDescription": "Plostack\uc740 \ud504\ub85c\uc81d\ud2b8 \uc791\uc5c5\uacf5\uac04\uc5d0\uc11c \uac1c\ubc1c\uacfc QA\ub97c \uc9c4\ud589\ud558\uace0 \uc2b9\uc778\ub41c \ubc94\uc704\uc758 \uc804\ub2ec\uacfc \uc6b4\uc601 \ubc30\ud3ec \ud6c4 \uc815\ub9ac\ub97c \uc778\uacc4\ud558\ub294 \uaddc\uce59\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
     "developerName": "Plostack Contributors",
     "category": "Coding",
     "capabilities": [
@@ -48,8 +33,7 @@
     ],
     "websiteURL": "https://github.com/plozen/plozen-public-plugins/tree/main/plugins/plostack",
     "defaultPrompt": [
-      "Plostack\uc73c\ub85c PDF/PPTX export \uac00\ub2a5\ud55c \ud3ec\ud2b8\ud3f4\ub9ac\uc624 HTML \ubb38\uc11c\ub97c \uc124\uacc4\ud574\uc918.",
-      "Plostack\uc73c\ub85c \ub9ac\ubdf0, QA, \uac80\uc99d, PR \uad00\ubb38\uc774 \uc788\ub294 \uc791\uc5c5\uc744 \uc870\uc728\ud574\uc918."
+      "Plostack \uc791\uc5c5 \uaddc\uce59\uc5d0 \ub530\ub77c \uac1c\ubc1c\uacfc \uac80\uc99d\uc744 \uc9c4\ud589\ud574\uc918."
     ],
     "brandColor": "#2563EB",
     "screenshots": []
