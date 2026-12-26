@@ -1,7 +1,7 @@
 {
   "name": "plostack",
   "description": "Plostack은 Claude Code에서 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 플러그인입니다.",
-  "version": "0.6.10",
+  "version": "0.6.11",
   "author": {
     "name": "Plostack Contributors"
   },
