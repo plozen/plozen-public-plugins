@@ -1,0 +1,12 @@
+{
+  "profile": "kpop-shortform",
+  "channel_id": "",
+  "cta_ko": "",
+  "cta_en": "",
+  "comment_ko": "",
+  "comment_en": "",
+  "runtime_file": "~/.config/plostack/shortform/runtime.env",
+  "oauth_dir": "~/.config/plostack/youtube-oauth",
+  "legacy_client_file": "~/.config/plostack/youtube-oauth.json",
+  "output_dir": "~/workspace/kpop-shortform-autopilot"
+}

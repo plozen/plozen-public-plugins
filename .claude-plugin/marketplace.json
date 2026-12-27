@@ -1,17 +1,17 @@
 {
-  "name": "plozen-public-plugins",
+  "name": "plostack",
   "owner": {
     "name": "PLOZEN"
   },
   "metadata": {
-    "description": "PLOZEN 공개 플러그인 마켓플레이스입니다. Codex와 Claude Code에서 사용할 수 있는 공개 스킬 플러그인을 제공합니다."
+    "description": "Codex와 Claude Code에서 공유하는 Plostack 스킬과 역할 모음입니다."
   },
   "plugins": [
     {
       "name": "plostack",
       "source": "./plugins/plostack",
-      "description": "Plostack은 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 스킬팩입니다.",
-      "version": "0.6.12",
+      "description": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
+      "version": "1.0.0",
       "category": "workflow",
       "author": {
         "name": "Plostack Contributors"

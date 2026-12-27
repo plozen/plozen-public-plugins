@@ -1,0 +1,7 @@
+name = "designer"
+description = "DESIGN.md 기준 화면 구현 또는 읽기 전용 시각 평가. mode=build 또는 review."
+sandbox_mode = "workspace-write"
+
+developer_instructions = """
+plostack:orchestration-harness를 적용하고 이 TOML 기준 ../skills/orchestration-harness/references/roles.md의 designer 항목을 읽고 수행한다. 기본 mode=build이며 mode=review는 읽기 전용이다.
+"""

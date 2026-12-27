@@ -1,71 +1,27 @@
 # PLOZEN Public Plugins
 
-PLOZEN 공개 플러그인 마켓플레이스입니다.
+Codex와 Claude Code가 [Plostack](plugins/plostack/README.md) 한 패키지를 공유합니다. 유지보수 원본은 `plugins/plostack/`입니다. 공통 작업 규칙은 [orchestration-harness](plugins/plostack/skills/orchestration-harness/SKILL.md)에서 관리합니다.
 
-이 저장소는 하나의 플러그인 원본을 두고 runtime별 manifest를 분리합니다.
+## 설치
 
-- `manifest`: 플러그인과 마켓플레이스 정보를 적는 설정 파일
-- `runtime`: Codex, Claude Code, OpenClaw, Hermes 같은 실행 환경
-- `source of truth`: 실제 스킬과 플러그인 파일의 기준 원본
+Codex에서는 공개 마켓플레이스 또는 로컬 원본 중 하나를 등록합니다.
 
-## 전역 지침 템플릿
-
-- `templates/AGENTS.md`: 공통 AGENTS 지침 템플릿. 로컬 환경별 `## Customization` 블록은 포함하지 않는다.
-
-## 구조
-
-```text
-plozen-public-plugins/
-├── .agents/plugins/marketplace.json
-├── .claude-plugin/marketplace.json
-├── .opencode/marketplace.json
-├── .hermes/marketplace.json
-└── plugins/
-    └── plostack/
-        ├── .codex-plugin/plugin.json
-        ├── .claude-plugin/plugin.json
-        └── skills/
-```
-
-## Codex
-
-Git marketplace로 등록합니다.
-
-```bash
+```sh
 codex plugin marketplace add plozen/plozen-public-plugins
+codex plugin add plostack@plostack
 ```
 
-Git marketplace로 등록된 경우 아래 명령으로 runtime cache를 갱신합니다.
+개발 환경은 첫 명령의 저장소 이름 자리에 저장소 루트 절대 경로를 씁니다. Git으로 등록한 마켓플레이스는 `codex plugin marketplace upgrade plostack`로 갱신합니다. 로컬 등록은 원본에서 작업하고 해당 버전의 설치 캐시에 변경분을 반영합니다.
 
-```bash
-codex plugin marketplace upgrade plozen-public-plugins
-```
-
-로컬 source로 등록하는 개발 환경에서는 `upgrade` 대상이 아니므로, 변경 후 cache 검증 명령으로 반영 상태를 확인합니다.
-
-Codex CLI는 marketplace 관리 명령을 제공하고, 플러그인 활성화는 Codex의 plugin UI 또는 설정 파일에서 관리합니다.
-
-## Claude Code
+Claude Code에서는 다음 두 명령을 사용합니다.
 
 ```text
 /plugin marketplace add plozen/plozen-public-plugins
-/plugin install plostack@plozen-public-plugins
+/plugin install plostack@plostack
 ```
 
-## OpenClaw / Hermes
+## 유지보수
 
-`.opencode/marketplace.json`과 `.hermes/marketplace.json`은 호환 manifest 후보입니다. 각 runtime의 실제 manifest schema가 확인되면 이 파일을 해당 형식에 맞춰 조정합니다.
-
-## Runtime Cache 검증
-
-로컬 source와 Codex runtime cache가 같은지 확인합니다.
-
-```bash
-VERSION="$(python3 -c 'import json; print(json.load(open("plugins/plostack/.codex-plugin/plugin.json"))["version"])')"
-test -d "$HOME/.codex/plugins/cache/plozen-public-plugins/plostack/$VERSION"
-diff -qr plugins/plostack "$HOME/.codex/plugins/cache/plozen-public-plugins/plostack/$VERSION"
-```
-
-## 포함 플러그인
-
-- `plostack`: 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 스킬팩
+- Codex 카탈로그는 `.agents/plugins/marketplace.json`, Claude Code 카탈로그는 `.claude-plugin/marketplace.json`입니다. 두 런타임의 플러그인 매니페스트와 Claude 카탈로그 버전을 함께 갱신합니다. `.opencode/marketplace.json`은 같은 원본을 가리키는 호환 후보입니다.
+- [사용자 지침 템플릿](templates/AGENTS.md)과 [설정 예시](plugins/plostack/examples/)에 실제 계정·담당자·경로를 기록하지 않습니다. 이전 설치를 전환할 때는 사용자 설정을 먼저 백업하고 새 패키지 하나로 호출과 역할 경로를 바꿉니다. 이전 원본과 자격 증명은 별도로 보존합니다.
+- 오프라인 회귀 검사는 Python 3.11 이상과 FFmpeg·ffprobe가 있는 환경에서 `python3 -B tests/run.py`로 실행합니다. 모델·실제 게시 계정은 필요하지 않습니다.

@@ -1,0 +1,14 @@
+[agents.developer-junior]
+config_file = "/path/to/plugins/plostack/agents/developer-junior.toml"
+
+[agents.developer-senior]
+config_file = "/path/to/plugins/plostack/agents/developer-senior.toml"
+
+[agents.designer]
+config_file = "/path/to/plugins/plostack/agents/designer.toml"
+
+[agents.researcher]
+config_file = "/path/to/plugins/plostack/agents/researcher.toml"
+
+[agents.reviewer]
+config_file = "/path/to/plugins/plostack/agents/reviewer.toml"

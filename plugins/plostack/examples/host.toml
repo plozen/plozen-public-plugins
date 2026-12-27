@@ -1,0 +1,36 @@
+# 필요한 항목만 ~/.config/plostack/host.toml에 작성한다. 봇과 대상은 현지 등록을 대조한다.
+[roles]
+pm = ""
+development = []
+designer = ""
+qa = ""
+researcher = ""
+
+[worker]
+model_table = "" # 새 Orca Codex 워커에만 적용할 사용자 배정표 경로
+
+[vault]
+name = ""
+cli = ""
+writer = ""
+issues = "Issues"
+todo = ""
+history = "History"
+timezone = "UTC"
+
+[browser]
+manual_limit = 3
+check = ""
+playwright = ""
+profile = ""
+
+[ssh]
+aliases = []
+
+[oauth]
+helper = ""
+
+[blog]
+url = "https://blog.example/{category}/{YYYY}/{MM}/{DD}/{slug}.html"
+property = "sc-domain:blog.example"
+categories = []

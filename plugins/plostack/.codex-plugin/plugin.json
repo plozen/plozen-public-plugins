@@ -1,7 +1,7 @@
 {
   "name": "plostack",
-  "version": "0.6.12",
-  "description": "Plostack\uc740 Codex\uc5d0\uc11c \ud504\ub85c\uc81d\ud2b8 \uc791\uc5c5\uacf5\uac04, QA, \uc2b9\uc778\ub41c \uc804\ub2ec\uacfc \uc6b4\uc601 \ubc30\ud3ec \ud6c4 \uc815\ub9ac\ub97c \uc548\ub0b4\ud558\ub294 \ud50c\ub7ec\uadf8\uc778\uc785\ub2c8\ub2e4.",
+  "version": "1.0.0",
+  "description": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
   "author": {
     "name": "Plostack Contributors",
     "url": "https://github.com/plozen"
@@ -11,19 +11,19 @@
   "license": "MIT",
   "keywords": [
     "skills",
+    "agents",
     "orchestration",
-    "commit",
-    "git",
-    "review",
-    "qa",
     "workflow",
-    "secrets"
+    "qa",
+    "work-log",
+    "blog",
+    "shortform"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Plostack",
-    "shortDescription": "\uc791\uc5c5\uacf5\uac04, QA, \uc2b9\uc778\ub41c \uc804\ub2ec\uacfc \ubc30\ud3ec \ud6c4 \uc815\ub9ac.",
-    "longDescription": "Plostack\uc740 \ud504\ub85c\uc81d\ud2b8 \uc791\uc5c5\uacf5\uac04\uc5d0\uc11c \uac1c\ubc1c\uacfc QA\ub97c \uc9c4\ud589\ud558\uace0 \uc2b9\uc778\ub41c \ubc94\uc704\uc758 \uc804\ub2ec\uacfc \uc6b4\uc601 \ubc30\ud3ec \ud6c4 \uc815\ub9ac\ub97c \uc778\uacc4\ud558\ub294 \uaddc\uce59\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+    "shortDescription": "작업 배정, QA, 업무 기록과 콘텐츠 제작을 위한 스킬·역할 모음",
+    "longDescription": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
     "developerName": "Plostack Contributors",
     "category": "Coding",
     "capabilities": [
@@ -33,7 +33,7 @@
     ],
     "websiteURL": "https://github.com/plozen/plozen-public-plugins/tree/main/plugins/plostack",
     "defaultPrompt": [
-      "Plostack \uc791\uc5c5 \uaddc\uce59\uc5d0 \ub530\ub77c \uac1c\ubc1c\uacfc \uac80\uc99d\uc744 \uc9c4\ud589\ud574\uc918."
+      "plostack:orchestration-harness를 적용해 담당과 승인 범위를 정리해줘."
     ],
     "brandColor": "#2563EB",
     "screenshots": []

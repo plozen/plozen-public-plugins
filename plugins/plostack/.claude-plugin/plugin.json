@@ -1,7 +1,7 @@
 {
   "name": "plostack",
-  "description": "Plostack은 Claude Code에서 프로젝트 작업공간, QA, 승인된 전달과 운영 배포 후 정리를 안내하는 플러그인입니다.",
-  "version": "0.6.12",
+  "description": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
+  "version": "1.0.0",
   "author": {
     "name": "Plostack Contributors"
   },
@@ -10,12 +10,12 @@
   "license": "MIT",
   "keywords": [
     "skills",
+    "agents",
     "orchestration",
-    "commit",
-    "git",
-    "review",
-    "qa",
     "workflow",
-    "secrets"
+    "qa",
+    "work-log",
+    "blog",
+    "shortform"
   ]
 }

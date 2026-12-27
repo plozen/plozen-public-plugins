@@ -1,7 +1,7 @@
 {
-  "name": "plozen-public-plugins",
+  "name": "plostack",
   "interface": {
-    "displayName": "PLOZEN Public Plugins"
+    "displayName": "Plostack"
   },
   "plugins": [
     {
