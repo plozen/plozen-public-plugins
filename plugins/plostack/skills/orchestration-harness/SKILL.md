@@ -17,6 +17,7 @@ description: Plostack 공통 작업 규칙. 대표의 직원 직접 지시, PM�
 
 기기별 담당·경로·도구는 Git 밖의 사용자 설정 `~/.config/plostack/host.toml`에서 해당 항목만 확인한다. [환경 예시](../../examples/host.toml)는 실제 대상이나 권한을 지정하지 않는다. 모호한 대상은 확인할 때까지 그 작업만 보류한다.
 
+- `DESIGN.md` 작성과 제품 UI 설계·구현·문구 수정·검수에는 [디자인 기준](../design-harness/SKILL.md)을 적용한다.
 - 역할을 호출하면 [역할별 범위](references/roles.md)를 적용한다.
 - Vault·Todo·오류 기록은 [노트 접근](references/vault.md), 브라우저·Playwright·SSH·계정 조회는 [실행 환경](references/tools.md)을 사용 전에 읽는다.
 - 명시한 [작업일지 작성·조회](../daily-work-log/SKILL.md), [블로그 한 편](../blog-post-autopilot/SKILL.md), [숏폼 제작](../kpop-shortform-autopilot/SKILL.md)에만 각각의 전문 스킬을 연결한다. 다른 업무에 해당 게시 절차를 적용하지 않는다.

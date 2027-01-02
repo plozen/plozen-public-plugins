@@ -1,7 +1,7 @@
 {
   "name": "plostack",
   "version": "1.0.0",
-  "description": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
+  "description": "Plostack은 작업 배정과 승인, UI 디자인 기준과 구현, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 6개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
   "author": {
     "name": "Plostack Contributors",
     "url": "https://github.com/plozen"
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "Plostack",
     "shortDescription": "작업 배정, QA, 업무 기록과 콘텐츠 제작을 위한 스킬·역할 모음",
-    "longDescription": "Plostack은 작업 배정과 승인, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 5개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
+    "longDescription": "Plostack은 작업 배정과 승인, UI 디자인 기준과 구현, 프로젝트 QA, 작업일지, 블로그와 숏폼 제작을 다루는 스킬 6개와 개발·디자인·조사·리뷰 역할 5개를 제공합니다.",
     "developerName": "Plostack Contributors",
     "category": "Coding",
     "capabilities": [

@@ -5,6 +5,7 @@
 | 호출 | 담당 |
 | --- | --- |
 | [`plostack:orchestration-harness`](skills/orchestration-harness/SKILL.md) | PM·담당자·프로젝트 세션, 작업공간과 워커 배정, Vault·도구·승인·정리 |
+| [`plostack:design-harness`](skills/design-harness/SKILL.md) | DESIGN.md 최초 선택·공식 근거, 제품 UI 문구와 접근성 구현·검수 |
 | [`plostack:project-qa`](skills/project-qa/SKILL.md) | 개발과 운영 구분, 영향별 회귀 검사와 독립 검증 |
 | [`plostack:daily-work-log`](skills/daily-work-log/SKILL.md) | 본인 일지 작성과 날짜·사람별 기록 조회 |
 | [`plostack:blog-post-autopilot`](skills/blog-post-autopilot/SKILL.md) | 글 한 편의 조사·초안·검토와 승인된 게시·색인 요청 |

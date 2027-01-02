@@ -14,7 +14,7 @@ SKILLS = PLUGIN / "skills"
 HARNESS = SKILLS / "orchestration-harness"
 SHORTS = SKILLS / "kpop-shortform-autopilot"
 ROLES = {"designer", "developer-junior", "developer-senior", "researcher", "reviewer"}
-NAMES = {"orchestration-harness", "project-qa", "daily-work-log",
+NAMES = {"orchestration-harness", "design-harness", "project-qa", "daily-work-log",
          "blog-post-autopilot", "kpop-shortform-autopilot"}
 
 
